@@ -1,5 +1,9 @@
 # Revision history for vessel
 
+## Unreleased
+
+* Allow aeson 2.3
+
 ## 0.3.0.2
 
 * Support GHC 9.12
